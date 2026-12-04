@@ -7,11 +7,18 @@
 
 設計階段，尚無程式碼。
 
-- 已確認：來源是各種格式的收據（照片、影像、PDF）；目標是支出傳票（`invo` 表）。
-- 已確認：第一版採連網辨識，接 Claude 或 Gemini 的 API。
-- 待決定：實作技術（見設計文件，尚未撰寫）。
-- 待確認：傳票的編號與借貸規則，見
-  [docs/reference/chraccount-database.md](docs/reference/chraccount-database.md) 的「尚未確認」一節。
+- 設計文件（待核可）：
+  [docs/superpowers/specs/2026-12-04-receipt-ocr-design.md](docs/superpowers/specs/2026-12-04-receipt-ocr-design.md)
+- 資料庫結構參考：
+  [docs/reference/chraccount-database.md](docs/reference/chraccount-database.md)
+
+已確認的方向：
+
+- 來源是各種格式的收據（照片、影像、PDF）；目標是支出傳票（`invo` 表）。
+- 第一版採連網辨識，接 Claude 或 Gemini 的 API。
+- C# 桌面程式，邏輯做成公用元件，保留日後接網頁或雲端的空間。
+
+尚未確認：傳票的編號與借貸規則。這只阻擋「寫入帳本」那一段，見設計文件 §9。
 
 ## 這個 repo 裡沒有什麼，以及為什麼
 
@@ -31,5 +38,5 @@
 
 - 會計系統只能在 Windows 上執行，資料庫是 Access（Jet 4.0）。
   讀寫 `.mdb` 的程式碼與整合測試只能在 Windows 上跑。
-- 與資料庫無關的邏輯（辨識結果解析、科目對應、傳票組成、借貸平衡檢查）
-  應能在任何作業系統上建置與測試。
+- 與資料庫無關的邏輯（辨識、科目建議、傳票組成、驗證、審核畫面）
+  應能在任何作業系統上建置與測試。設計文件 §10 的里程碑 M1 全部屬於這一類。
