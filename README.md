@@ -5,9 +5,9 @@
 
 ## 目前狀態
 
-設計階段，尚無程式碼。
+設計已核可，實作計畫撰寫中，尚無程式碼。
 
-- 設計文件（待核可）：
+- 設計文件（已核可）：
   [docs/superpowers/specs/2026-12-04-receipt-ocr-design.md](docs/superpowers/specs/2026-12-04-receipt-ocr-design.md)
 - 資料庫結構參考：
   [docs/reference/chraccount-database.md](docs/reference/chraccount-database.md)
