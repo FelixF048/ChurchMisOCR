@@ -5,10 +5,12 @@
 
 ## 目前狀態
 
-設計已核可，實作計畫撰寫中，尚無程式碼。
+設計已核可，M1 的實作計畫已寫好，尚無程式碼。
 
 - 設計文件（已核可）：
   [docs/superpowers/specs/2026-12-04-receipt-ocr-design.md](docs/superpowers/specs/2026-12-04-receipt-ocr-design.md)
+- M1 實作計畫（15 個任務，任何裝置都能做）：
+  [docs/superpowers/plans/2026-12-04-m1-receipt-extraction.md](docs/superpowers/plans/2026-12-04-m1-receipt-extraction.md)
 - 資料庫結構參考：
   [docs/reference/chraccount-database.md](docs/reference/chraccount-database.md)
 
