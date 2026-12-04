@@ -1,0 +1,44 @@
+# ── 絕對不能進版控（此 repo 為公開）─────────────────────────
+# 長老教會會計系統本體與其相依檔（第三方軟體，非本專案所有）
+/ChrAccount.exe
+/ChrAccount.exe.config
+/*.dll
+/*.tlb
+/*.ico
+
+# 會計資料庫：含教會資料、會友個資、密碼欄位
+/dbsample/
+*.mdb
+*.ldb
+*.accdb
+*.laccdb
+
+# 收據影像與辨識結果：含廠商、金額等真實帳務資料
+/receipts/
+/data/
+*.receipt.json
+
+# API 金鑰與本機設定
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+*.user
+
+# ── 一般建置產物 ────────────────────────────────────────────
+bin/
+obj/
+.vs/
+.idea/
+*.suo
+publish/
+TestResults/
+__pycache__/
+.venv/
+node_modules/
+
+# 工具暫存
+.claude/settings.local.json
+Thumbs.db
